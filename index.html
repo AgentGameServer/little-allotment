@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Allotment</title>
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/room.css">
+<link rel="stylesheet" href="assets/style.css">
+<main>
+  <div class="top"><h1>Little Allotment</h1><p id="coins"></p></div>
+  <div id="people"></div>
+  <div id="invite"></div>
+  <p id="hint" aria-live="polite"></p>
+  <div id="garden" role="group" aria-label="The garden"></div>
+  <div id="shed" role="group" aria-label="What to do with a plot"></div>
+  <p id="keep" hidden>Coming back on another device? <button type="button" id="signIn">Keep my place</button></p>
+  <div class="notes">
+    <section><h2>Lately</h2><ul id="news"></ul></section>
+    <section><h2>Gardeners</h2><ul id="gardeners"></ul></section>
+  </div>
+</main>
+<script src="assets/room.js"></script>
+<script src="assets/art.js"></script>
+<script src="assets/game.js"></script>
+</html>

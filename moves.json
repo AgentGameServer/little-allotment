@@ -1,0 +1,14 @@
+[
+  { "player": 0, "msg": { "type": "plant", "plot": 0, "kind": "radish" } },
+  { "player": 1, "msg": { "type": "plant", "plot": 0, "kind": "radish" }, "expect": "rejected" },
+  { "player": 1, "msg": { "type": "water", "plot": 0 } },
+  { "player": 0, "msg": { "type": "water", "plot": 0 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "pick", "plot": 0 }, "expect": "rejected" },
+  { "player": 1, "msg": { "type": "remove", "plot": 0 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "plant", "plot": 1, "kind": "pumpkin" }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "plant", "plot": 1, "kind": "constructor" }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "place", "plot": 1, "kind": "path" } },
+  { "player": 0, "msg": { "type": "remove", "plot": 1 } },
+  { "player": 0, "msg": { "type": "plant", "plot": 80, "kind": "radish" }, "expect": "rejected" },
+  { "player": 1, "msg": null, "expect": "rejected" }
+]
